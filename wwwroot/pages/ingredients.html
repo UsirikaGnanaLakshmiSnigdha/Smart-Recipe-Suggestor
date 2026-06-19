@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Ingredients</title>
+
+    <link rel="stylesheet"
+          href="../css/admin.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="sidebar">
+
+        <h2>Smart Recipe Suggestor</h2>
+
+        <a href="dashboard.html">Dashboard</a>
+
+        <a href="categories.html">Categories</a>
+
+        <a href="ingredients.html">Ingredients</a>
+
+        <a href="recipes.html">Recipes</a>
+
+    </div>
+
+    <div class="content">
+
+        <h1>Ingredients</h1>
+
+        <input type="text"
+               id="ingredientName"
+               placeholder="Enter Ingredient">
+
+        <button onclick="addIngredient()">
+            Add Ingredient
+        </button>
+
+        <table>
+
+            <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>Ingredient Name</th>
+                </tr>
+            </thead>
+
+            <tbody id="ingredientTableBody">
+
+            </tbody>
+
+        </table>
+
+    </div>
+
+</div>
+
+<script src="../js/ingredient.js"></script>
+
+</body>
+</html>

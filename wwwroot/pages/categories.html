@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Categories</title>
+
+    <link rel="stylesheet"
+          href="../css/admin.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="sidebar">
+
+        <h2>Smart Recipe Suggestor</h2>
+
+        <a href="dashboard.html">Dashboard</a>
+
+        <a href="categories.html">Categories</a>
+
+        <a href="ingredients.html">Ingredients</a>
+
+        <a href="recipes.html">Recipes</a>
+
+    </div>
+
+    <div class="content">
+
+        <h1>Categories</h1>
+
+        <input type="text"
+               id="categoryName"
+               placeholder="Enter Category Name">
+
+        <button onclick="addCategory()">
+            Add Category
+        </button>
+
+        <table>
+
+            <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>Category Name</th>
+                </tr>
+            </thead>
+
+            <tbody id="categoryTableBody">
+
+            </tbody>
+
+        </table>
+
+    </div>
+
+</div>
+
+<script src="../js/category.js"></script>
+
+</body>
+</html>
